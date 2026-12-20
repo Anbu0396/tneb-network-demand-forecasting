@@ -1,0 +1,31 @@
+# Python & virtual environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets & environment variables
+.env
+.env.*
+
+# Private utility data & generated large files
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Local vector DB & model weights
+chroma_db/
+outputs/models/*
+!outputs/models/.gitkeep
+
+# Node / React (if used in app/)
+app/node_modules/
+app/dist/
+app/build/
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+.vscode/
